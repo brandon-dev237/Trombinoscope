@@ -1,3 +1,5 @@
+<?php require_once 'connexion.php'; ?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,9 +16,9 @@
             <ul class="Menu">
                 <li> <a href="#banner">Accueil </a> </li>
                 <li> <a href="#t1">Presentation </a> </li>
-                <li> <a href="promotion.html">Promotion </a> </li>
+                <li> <a href="promotion.php">Promotion </a> </li>
                 <li> <a href="#footer">Contact </a> </li>
-                <li> <a href="#">Administration </a> </li>
+                <li> <a href="administration.php">Administration </a> </li>
             </ul>
         </div>
     </nav>
